@@ -1,0 +1,7 @@
+Date,Name,Age,Gender,Systolic_BP,Diastolic_BP,Heart_rate,Blood_glucose,Total_cholesterol,HDL,LDL,Triglycerides,BMI,Temperature_C,Oxygen_saturation,Notes
+2024-01-02,Alex Johnson,28,Male,128,84,74,98,205,48,132,125,27.2,36.6,98,Annual checkup baseline. Fasting 12h. Doctor noted slight BP elevation.
+2024-01-15,Alex Johnson,28,Male,126,82,72,95,202,50,128,120,27.0,36.7,98,Follow-up after starting exercise program. Slight improvement.
+2024-02-01,Alex Johnson,28,Male,122,80,70,92,198,52,124,115,26.7,36.5,99,Consistent training showing results. BP improving.
+2024-02-15,Alex Johnson,28,Male,120,79,68,90,195,54,118,110,26.4,36.6,99,Cholesterol dropping. HDL improving with cardio work.
+2024-03-01,Alex Johnson,28,Male,118,78,66,88,191,56,114,105,26.1,36.6,99,Great progress. Doctor pleased with BP and lipid trends.
+2024-03-15,Alex Johnson,28,Male,116,76,64,86,188,58,110,100,25.8,36.7,99,Post half-marathon check. All metrics improving steadily.

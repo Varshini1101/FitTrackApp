@@ -1,0 +1,38 @@
+Date,Name,Age,Gender,Activity,Intensity,Duration_min,Calories_burned,Heart_rate_avg,Sleep_hours,Water_glasses,Weight_kg,Mood,Notes
+2024-01-02,Alex Johnson,28,Male,Running,Medium,35,315,138,7.5,8,82.4,Great 😊,Morning run around the park - felt strong
+2024-01-04,Alex Johnson,28,Male,Weight Training,High,55,385,128,6.8,7,82.2,Energized 💪,Chest and back day - new bench PR
+2024-01-06,Alex Johnson,28,Male,Cycling,Medium,50,360,125,8.1,9,82.1,Great 😊,Long cycle along the riverside
+2024-01-08,Alex Johnson,28,Male,HIIT,High,30,420,165,7.2,8,82.0,Okay 😐,Tough session but pushed through
+2024-01-10,Alex Johnson,28,Male,Running,High,45,495,158,7.9,10,81.8,Energized 💪,5K PB - 23:14!
+2024-01-12,Alex Johnson,28,Male,Yoga,Low,60,195,82,8.5,7,81.7,Great 😊,Sunday recovery session
+2024-01-14,Alex Johnson,28,Male,Swimming,Medium,40,340,128,6.5,8,81.5,Tired 😴,Legs tired from weekend
+2024-01-16,Alex Johnson,28,Male,Weight Training,High,60,420,135,7.0,9,81.4,Energized 💪,Leg day - squats felt great
+2024-01-18,Alex Johnson,28,Male,Running,Medium,40,360,141,7.8,8,81.3,Great 😊,Easy pace recovery run
+2024-01-20,Alex Johnson,28,Male,HIIT,High,25,350,170,6.9,7,81.2,Stressed 😤,Work stress but completed the session
+2024-01-22,Alex Johnson,28,Male,Cycling,High,60,528,155,8.2,10,81.0,Great 😊,Hill intervals - really challenging
+2024-01-24,Alex Johnson,28,Male,Yoga,Low,60,195,78,9.0,8,80.9,Great 😊,Deep stretch - body needed it
+2024-01-26,Alex Johnson,28,Male,Running,High,50,550,162,7.5,9,80.8,Energized 💪,10K run - consistent pace throughout
+2024-01-28,Alex Johnson,28,Male,Weight Training,Medium,50,300,118,7.1,8,80.7,Okay 😐,Shoulders and arms - moderate effort
+2024-01-30,Alex Johnson,28,Male,Swimming,High,45,495,148,8.0,9,80.6,Great 😊,Sprint sets - new technique working
+2024-02-01,Alex Johnson,28,Male,HIIT,Medium,30,330,152,7.3,8,80.4,Energized 💪,Morning HIIT before work
+2024-02-03,Alex Johnson,28,Male,Running,Medium,38,342,136,7.6,7,80.3,Great 😊,Easy interval training
+2024-02-05,Alex Johnson,28,Male,Cycling,Medium,45,324,122,8.1,10,80.1,Great 😊,Flat route - focused on cadence
+2024-02-07,Alex Johnson,28,Male,Weight Training,High,65,455,140,6.7,8,80.0,Energized 💪,Full body compound movements
+2024-02-09,Alex Johnson,28,Male,Yoga,Low,60,195,80,8.8,9,79.9,Great 😊,Flexibility noticeably improving
+2024-02-11,Alex Johnson,28,Male,Running,High,55,605,160,7.4,8,79.8,Energized 💪,Half marathon training run - 12km
+2024-02-13,Alex Johnson,28,Male,HIIT,High,35,490,168,7.0,9,79.7,Okay 😐,New circuit routine - very intense
+2024-02-15,Alex Johnson,28,Male,Swimming,Medium,40,340,130,8.3,8,79.5,Great 😊,Technique drills - good focus session
+2024-02-17,Alex Johnson,28,Male,Weight Training,Medium,55,330,120,7.7,7,79.4,Okay 😐,Deload week - lighter weights
+2024-02-19,Alex Johnson,28,Male,Running,Low,30,210,112,7.2,9,79.3,Tired 😴,Short easy run - legs needed rest
+2024-02-21,Alex Johnson,28,Male,Cycling,High,60,528,158,8.0,10,79.2,Energized 💪,Group ride - kept up well
+2024-02-23,Alex Johnson,28,Male,HIIT,High,30,420,172,7.5,8,79.1,Great 😊,Fastest session time yet
+2024-02-25,Alex Johnson,28,Male,Yoga,Low,60,195,76,9.1,7,79.0,Great 😊,Evening wind-down session
+2024-02-27,Alex Johnson,28,Male,Running,High,48,528,156,7.8,9,78.9,Energized 💪,Half marathon training - 11km tempo
+2024-03-01,Alex Johnson,28,Male,Weight Training,High,60,420,138,7.0,8,78.8,Energized 💪,Back to heavy lifting - strong session
+2024-03-03,Alex Johnson,28,Male,Swimming,High,45,495,150,8.2,9,78.7,Great 😊,Open water swim practice
+2024-03-05,Alex Johnson,28,Male,HIIT,Medium,30,330,148,6.8,8,78.5,Okay 😐,Midweek maintenance session
+2024-03-07,Alex Johnson,28,Male,Running,Medium,42,378,140,7.5,10,78.4,Great 😊,Park run - 24:02 - improving
+2024-03-09,Alex Johnson,28,Male,Cycling,Low,40,240,105,8.4,8,78.3,Great 😊,Recovery ride - easy spin
+2024-03-11,Alex Johnson,28,Male,Weight Training,High,65,455,142,7.2,9,78.2,Energized 💪,Deadlift day - hit 120kg!
+2024-03-13,Alex Johnson,28,Male,Yoga,Low,60,195,79,8.6,7,78.1,Great 😊,Pre-race week stretch session
+2024-03-15,Alex Johnson,28,Male,Running,High,60,660,165,7.9,9,78.0,Energized 💪,Half marathon race - 1:58:34 PB!
